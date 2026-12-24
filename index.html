@@ -1626,6 +1626,12 @@ h1 .ln, h1 .full-stop { display: inline-block; }
   .tz-ticks span:nth-child(even) { display: none; }
   .pipe text { font-size: 17px; }
 }
+.xp-more { margin-top: 36px; text-align: center; }
+/* Between phones and wide screens: the email keeps to one line, with Copy above it */
+@media (min-width: 481px) and (max-width: 1279px) { .cc .val { grid-column: 2 / -1; } .cc .copy { grid-row: 1; } }
+@media (min-width: 901px) and (max-width: 980px) { .contact-panel { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 981px) and (max-width: 1100px) { .cc .val { font-size: clamp(.875rem, 1.45vw, 1rem); } }
+@media (max-width: 980px) { .contact-panel .deco:nth-of-type(2) { left: -46px !important; bottom: -90px !important; width: 124px !important; height: 124px !important; } }
 /* On paper: no ring of dots (it is drawn for the screen), no pause button, no shadow box */
 @media print { #hero-dots, #motion-btn { display: none !important; } .hero-badge { box-shadow: none; } }
 </style>
@@ -1659,6 +1665,7 @@ h1 .ln, h1 .full-stop { display: inline-block; }
   <symbol id="i-work" viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></symbol>
   <symbol id="i-trend" viewBox="0 0 24 24"><path d="M16 18l2.29-2.29-4.88-4.88-4 4L2 7.41 3.41 6l6 6 4-4 6.3 6.29L22 12v6z"/></symbol>
   <symbol id="i-open" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></symbol>
 </svg>
 
@@ -1720,6 +1727,7 @@ h1 .ln, h1 .full-stop { display: inline-block; }
         <div class="cta">
           <a class="btn" href="#why">Check my fit for your role</a>
           <a class="btn tonal" href="#product">See my product case studies</a>
+          <a class="btn outline" href="Shreenidhi-Doddathota-Resume.pdf" target="_blank" rel="noopener">Résumé<span class="sr"> (PDF, opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-open"/></svg></a>
         </div>
         <ul class="hero-stats" aria-label="Highlights">
           <li><span class="ic c-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-money"/></svg></span><b>$3M a year</b><span>saved at Ford</span></li>
@@ -2257,6 +2265,7 @@ h1 .ln, h1 .full-stop { display: inline-block; }
               <li><b>Built and shipped</b><span>Live behind Duke sign-in since November 2026</span></li>
             </ul>
             <a class="btn" href="#fuqua-compass">Read the case study<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link xc-live" href="fuqua-compass/demo/index.html" target="_blank" rel="noopener">Try the demo (sample data)</a>
             <a class="link xc-live" href="https://fuqua-compass.pages.dev" target="_blank" rel="noopener">Open the live site (Duke sign-in)</a>
             <p class="fine">Student project, not an official Duke or Fuqua site. Screens use sample data.</p>
           </div>
@@ -2429,6 +2438,7 @@ h1 .ln, h1 .full-stop { display: inline-block; }
         <p class="tools-label">Technical skills</p>
         <ul class="tool-list"><li>SQL</li><li>Python</li><li>Power BI</li><li>Tableau</li><li>Figma</li><li>Jira</li><li>Agile and Scrum</li><li>APIs</li><li>Vehicle validation</li></ul>
       </div>
+      <p class="xp-more"><a class="btn outline" href="Shreenidhi-Doddathota-Resume.pdf" target="_blank" rel="noopener">Read my full résumé<span class="sr"> (PDF, opens in a new tab)</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-open"/></svg></a></p>
     </div>
   </section>
 
@@ -2472,6 +2482,11 @@ h1 .ln, h1 .full-stop { display: inline-block; }
             <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-people"/></svg></span>
             <span class="lbl">LinkedIn</span>
             <span class="val"><a href="https://www.linkedin.com/in/shreenidhid" target="_blank" rel="noopener">linkedin.com/in/shreenidhid</a></span>
+          </div>
+          <div class="cc">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-doc"/></svg></span>
+            <span class="lbl">Résumé</span>
+            <span class="val"><a href="Shreenidhi-Doddathota-Resume.pdf" target="_blank" rel="noopener">View my résumé (PDF)<span class="sr">, opens in a new tab</span></a></span>
           </div>
           <div class="cc">
             <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg></span>
@@ -3984,7 +3999,8 @@ h1 .ln, h1 .full-stop { display: inline-block; }
           <div><dt>Status</dt><dd>Live, Duke sign-in</dd></div>
         </dl>
         <div class="fqc-cta">
-          <a class="btn" href="https://fuqua-compass.pages.dev" target="_blank" rel="noopener">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-open"/></svg></a>
+          <a class="btn" href="fuqua-compass/demo/index.html" target="_blank" rel="noopener">Try the demo<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-open"/></svg></a>
+          <a class="btn outline" href="https://fuqua-compass.pages.dev" target="_blank" rel="noopener">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-open"/></svg></a>
           <button type="button" class="btn outline" data-go="fqc-solution">See the screens</button>
         </div>
         <p class="disclaimer">Student project, not an official Duke University or Fuqua School of Business site. The live site is open only to Duke email addresses, so every screen on this page uses sample data with fictional companies. Built with Claude Code.</p>
@@ -4772,7 +4788,7 @@ h1 .ln, h1 .full-stop { display: inline-block; }
         ? state.bridges.slice(0, 3).map((item) => '• ' + item.th.label + ': ' + item.th.short)
         : Array.from(list.children).slice(0, 3).map((li) => SKILLS[li.dataset.skill]).filter(Boolean).map((s) => '• ' + s.name + ': ' + s.short);
       const text = ['Shreenidhi (Shree) Doddathota', 'MBA candidate, Duke University’s Fuqua School of Business (Class of 2028). Open to Summer 2027 internships in product and tech.', 'Six years in software and automation for Airbus, Disney and Ford, including leading a 50-person global team at Ford.', '']
-        .concat(lines, ['', 'Email: shreenidhi.doddathota@duke.edu', 'LinkedIn: linkedin.com/in/shreenidhid']).join('\n');
+        .concat(lines, ['', 'Email: shreenidhi.doddathota@duke.edu', 'LinkedIn: linkedin.com/in/shreenidhid', 'Résumé: https://shreenidhi-dr.github.io/shree-portfolio/Shreenidhi-Doddathota-Resume.pdf']).join('\n');
       const done = (msg) => { copySummaryStatus.textContent = msg; clearTimeout(timer); timer = setTimeout(() => { copySummaryStatus.textContent = ''; }, 3500); };
       copyText(text, () => { if (fallbackPre) fallbackPre.hidden = true; done('Copied. It covers the three strongest matches shown above.'); }, () => {
         if (fallbackPre) { fallbackPre.textContent = text; fallbackPre.hidden = false; selectNode(fallbackPre); }
@@ -5624,7 +5640,9 @@ h1 .ln, h1 .full-stop { display: inline-block; }
   });
 
   /* ---------- Contact ---------- */
-  $$('.contact-panel .deco').forEach((el, i) => story(el, 1500, (s) => s.to(el, { transform: [`scale(0) rotate(${i ? -200 : 200}deg)`, 'none'] }, 1300, i * 120, SOFT), { nohover: true }));
+  // The panel decides when its two shapes appear: a shape still shrunk to a point can't tell whether it is on screen
+  const contact = $('.contact-panel');
+  story(contact, 1700, (s) => $$('.deco', contact).forEach((el, i) => s.to(el, { transform: [`scale(0) rotate(${i ? -200 : 200}deg)`, 'none'] }, 1300, i * 120, SOFT)), { nohover: true });
   document.addEventListener('copied', (e) => {
     if (off() || !e.detail) return;
     const r = e.detail.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, ids = ['sh-sparkle', 'sh-clover', 'sh-flower'], tint = ['f-y', 'f-g', 'f-r', 'f-b'];
